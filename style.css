@@ -1,0 +1,144 @@
+:root,
+[data-bs-theme="light"] {
+  /* แก้ไขสี accent หลักของหน้าเว็บได้ที่ตัวแปร --portfolio-accent */
+  --portfolio-accent: #9bd0f5;
+  --portfolio-accent-soft: rgba(155, 208, 245, 0.24);
+  --portfolio-accent-ink: #1d4f73;
+}
+
+[data-bs-theme="dark"] {
+  /* แก้ไขสี accent สำหรับโหมดมืดได้ที่นี่ */
+  --portfolio-accent: #7ec0ee;
+  --portfolio-accent-soft: rgba(126, 192, 238, 0.16);
+  --portfolio-accent-ink: #d4edff;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+}
+
+body {
+  font-family: "Sarabun", "Noto Sans Thai", "Segoe UI", Tahoma, sans-serif;
+  line-height: 1.75;
+}
+
+.site-header {
+  background-color: var(--bs-body-bg);
+  border-bottom-color: var(--portfolio-accent) !important;
+}
+
+.brand-dot {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 999px;
+  background-color: var(--portfolio-accent);
+  box-shadow: 0 0 0 4px var(--portfolio-accent-soft);
+  flex-shrink: 0;
+}
+
+.hero-section {
+  background: radial-gradient(
+    circle at top right,
+    var(--portfolio-accent-soft),
+    transparent 60%
+  );
+}
+
+.section-tinted {
+  background-color: var(--portfolio-accent-soft);
+}
+
+.whimsical-card {
+  background-color: var(--bs-body-bg);
+  border: 1.5px solid var(--portfolio-accent);
+  box-shadow: 0 10px 28px var(--portfolio-accent-soft);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.whimsical-card:hover {
+  transform: translateY(-2px);
+}
+
+.hero-card,
+.contact-card {
+  border-style: dashed;
+  border-width: 2px;
+}
+
+.section-heading {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.45rem;
+}
+
+.section-heading::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 3.25rem;
+  height: 0.28rem;
+  border-radius: 999px;
+  background-color: var(--portfolio-accent);
+}
+
+.section-heading-center::after {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.accent-pill {
+  background-color: var(--portfolio-accent-soft);
+  color: var(--portfolio-accent-ink);
+  border: 1px solid var(--portfolio-accent);
+  font-weight: 500;
+}
+
+.accent-tag {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--portfolio-accent-ink);
+  background-color: var(--portfolio-accent-soft);
+  border-bottom: 2px solid var(--portfolio-accent);
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+}
+
+.btn-accent {
+  background-color: var(--portfolio-accent);
+  border-color: var(--portfolio-accent);
+  color: #10324a;
+  font-weight: 600;
+}
+
+.btn-accent:hover,
+.btn-accent:focus-visible {
+  filter: brightness(0.95);
+  background-color: var(--portfolio-accent);
+  border-color: var(--portfolio-accent);
+  color: #10324a;
+}
+
+.theme-toggle-btn {
+  border: 1.5px solid var(--portfolio-accent);
+  background-color: var(--portfolio-accent-soft);
+  color: var(--portfolio-accent-ink);
+  font-weight: 500;
+}
+
+.theme-toggle-btn:hover,
+.theme-toggle-btn:focus-visible {
+  background-color: var(--portfolio-accent);
+  border-color: var(--portfolio-accent);
+  color: #10324a;
+}
+
+.placeholder-note {
+  font-style: italic;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+  color: var(--portfolio-accent-ink);
+}
